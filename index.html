@@ -14,7 +14,7 @@ html {
 scroll-behavior: smooth;
 }
 a, a:link, a:visited {color: blue;}
-.menuu { float: right; margin-right: 20px;  }
+.menuu {margin-right: 20px;  height: 30px;}
 body {margin: 0; font-family: "Comic Relief", system-ui; background-color: lightgray; overflow-y: auto; font-size: 15px;}
 #suur {height: 10vh;}
 #vaike {height: 20px;}
@@ -26,9 +26,10 @@ input {width: 35%; font-family: "Comic Relief", system-ui; border-image: linear-
 <link rel="stylesheet" href="/universaalne.css">
 </head>
 <body>
-<div id="uleval"><img src="lambanaljad_logo.svg" id="vaike"> lambanaljad</div><div id="alumine"><a class="menuu" href="#kolm">MINU</a> <a class="menuu" href="#kaks">OTSI</a> <a class="menuu" href="#yks">INFO</a>
+<div id="uleval"><img src="lambanaljad_logo.svg" id="vaike"> <img src="lambanaljad_tekst.svg"></div>
+<div id="alumine"><a class="menuu" href="#kolm"><img src="minu_lambanaljad.svg"></a> <a class="menuu" href="#kaks"><img src="lambanaljakogu.svg"</a> <a class="menuu" href="#yks"><img src="/"></a><a class="menuu" href="/"><img src="/lmbnljd.svg"></a>
 </div>
-<div id="yks">Teretulemast lehele lambanaljad!<br>See leht on väga-väga uus ja selle tegi <a href="https://valeNimi4.github.io">valeNimi4</a><br>(Praegu) pisikese naljakataloogi uurimiseks mine <a href="#kaks">otsingusse</a> <br>
+<div id="yks">Teretulemast lehele lambanaljad!<br>See leht on väga-väga uus ja selle tegi <a href="https://valeNimi4.github.io">valeNimi4</a><br>(Praegu) pisikese naljakataloogi uurimiseks mine <a href="#kaks">lambanaljakogusse</a> <br>
 Kui tahad nalja lisada
 mine lehele <a href="#kolm">MINU</a> ja logi sisse/tee konto ning saadki nalja lisada.<br>
 Hea lambanali ei solva ja on legaalne. Hea lambanaljataja on lugupidav, inimene (mitte robot) ja viisakas
@@ -42,7 +43,7 @@ Sinu andmeid ei jagata kolmandatele osapooltele.<br>
 Lambanaljad toetab nüüd teksti formaatimist.<br>Näiteks:<br>
 ((b))Paks kiri((B)) ((i))Kaldkiri((I)) ((u))Allajoonitud kiri((U))<br>
 Kuvatakse nii: <b>Paks kiri</b> <i>Kaldkiri</i> <u>Allajoonitud kiri</u></div>
-<div id="kaks"><a href="/"><img src="/lmbnljd.svg" height="25"><br></a><br>
+<div id="kaks"><img src="lambanaljakogu.svg" height="50"><br><br>
 <input id="otsing" placeholder="OTSI">   <a href="#kolm"><button>LISA NALI</button></a><br><br>
 <p id="naljad"></p></div>
 <div id="kolm">
